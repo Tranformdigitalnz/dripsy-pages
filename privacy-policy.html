@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dripsy — Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; color: #111827; line-height: 1.6; }
+  h1 { font-size: 32px; margin-bottom: 4px; letter-spacing: -0.5px; }
+  h2 { font-size: 20px; margin-top: 32px; margin-bottom: 8px; }
+  .updated { color: #6B7280; font-size: 14px; margin-bottom: 32px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  a { color: #2563EB; }
+  table { border-collapse: collapse; margin: 12px 0; width: 100%; font-size: 14px; }
+  th, td { border: 1px solid #E5E7EB; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #F9FAFB; font-weight: 600; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: May 1, 2026</p>
+
+<p>This Privacy Policy describes how Dripsy ("we", "us", "our") collects, uses, and shares information when you use the Dripsy mobile application ("the App"). Dripsy is operated by Michael Cao (sole proprietor, New Zealand), trading as Transform Digital.</p>
+
+<h2>Information we collect</h2>
+
+<p><strong>Account information.</strong> When you sign in with Apple or Google, we receive a unique account identifier and (if you choose to share it) your name and email address. We use this to create your account, save your rating history across devices, and contact you if needed for service or legal reasons.</p>
+
+<p><strong>Outfit photos.</strong> When you submit a photo for rating, we send the image to OpenAI's GPT-4o vision model via a secure server-side function for analysis. A compressed copy is also stored in your account so you can revisit your rating history. Photos are not used to train AI models per OpenAI's API data usage policy. You may delete any rating (and its photo) from the History screen at any time.</p>
+
+<p><strong>Ratings and feedback.</strong> The AI's output (overall score, written feedback, style categories, suggested fixes) is stored alongside your rating in your account.</p>
+
+<p><strong>Subscription information.</strong> If you purchase a Dripsy Pro subscription, the transaction is handled by Apple. RevenueCat — our subscription analytics provider — receives your account identifier so we can verify your subscription status across devices. Payment details (card numbers, etc.) never reach us; they are handled solely by Apple.</p>
+
+<p><strong>Local device storage.</strong> Streak counts, rating history caches, and your generated "Drip'd" persona card are stored on your device only. Uninstalling the App removes them.</p>
+
+<p><strong>Information we do NOT collect.</strong> We do not collect IDFA or advertising identifiers. We do not run analytics, crash reporting, or behavioural tracking SDKs. We do not collect precise location, contacts, microphone audio, or biometric data. We do not track you across other apps or websites.</p>
+
+<h2>How we use your information</h2>
+<ul>
+<li>To provide the core App functionality (rating outfits, generating feedback, tracking streaks, syncing across your devices)</li>
+<li>To verify and manage your subscription</li>
+<li>To prevent abuse and enforce our Terms of Service</li>
+<li>To respond to support requests</li>
+<li>To comply with legal obligations</li>
+</ul>
+
+<h2>Third-party services</h2>
+
+<table>
+<tr><th>Service</th><th>What they receive</th><th>Purpose</th></tr>
+<tr><td>OpenAI</td><td>Outfit photo, no user identifier</td><td>AI outfit analysis</td></tr>
+<tr><td>Supabase</td><td>Account, photos, ratings, history</td><td>Database, authentication, file storage</td></tr>
+<tr><td>RevenueCat</td><td>Account identifier, subscription state</td><td>Subscription management</td></tr>
+<tr><td>Apple</td><td>Sign-in token, payment info</td><td>Authentication, billing</td></tr>
+<tr><td>Google</td><td>Sign-in token (only if you choose Google sign-in)</td><td>Authentication</td></tr>
+<tr><td>SerpAPI</td><td>Anonymous style search query (e.g., "olive cargo pants streetwear ootd")</td><td>Inspiration board search</td></tr>
+<tr><td>Amazon (via RapidAPI)</td><td>Anonymous product search query</td><td>Shopping recommendations</td></tr>
+</table>
+
+<p>Each provider has their own privacy practices. Anonymous queries to SerpAPI and Amazon do not include your account identifier or photo.</p>
+
+<h2>Data storage and security</h2>
+
+<p>Account data and photos are stored on Supabase infrastructure (hosted on AWS) in the United States. If you are located in the European Union, the United Kingdom, or another jurisdiction outside the U.S., by using Dripsy you consent to your information being transferred to and processed in the United States.</p>
+
+<p>We use HTTPS for all network requests and rely on Supabase's row-level security to ensure you only have access to your own data. No system is perfectly secure; in the unlikely event of a data breach involving your information, we will notify you in accordance with applicable law.</p>
+
+<h2>Data retention</h2>
+
+<p>We retain your data while your account is active. When you delete your account from within the App (Account → Delete Account), we permanently remove your account record, photos, and ratings within 30 days. Some information may be retained longer where required by law (for example, payment records held by Apple).</p>
+
+<h2>Your rights</h2>
+
+<p>Depending on where you live, you may have the following rights:</p>
+<ul>
+<li><strong>Access</strong> — request a copy of the personal data we hold about you</li>
+<li><strong>Correction</strong> — ask us to correct inaccurate data</li>
+<li><strong>Deletion</strong> — request that we delete your data ("right to be forgotten"). You can do this directly from the Account screen, or by contacting us.</li>
+<li><strong>Portability</strong> — request your data in a machine-readable format</li>
+<li><strong>Objection</strong> — object to or restrict our processing of your data</li>
+<li><strong>Withdraw consent</strong> — withdraw consent for any processing based on consent</li>
+</ul>
+
+<p>To exercise any of these rights, email us at <a href="mailto:hello@transformdigital.co.nz">hello@transformdigital.co.nz</a>. We respond within 30 days.</p>
+
+<h2>Children's privacy</h2>
+
+<p>Dripsy is not intended for users under 13. We do not knowingly collect personal information from children under 13. If we learn that we have inadvertently collected such information, we will delete it. If you are a parent or guardian and believe your child has provided us with personal information, please contact us.</p>
+
+<h2>Changes to this Privacy Policy</h2>
+
+<p>We may update this Privacy Policy from time to time. The "Last updated" date at the top of this page reflects the most recent revision. Material changes will be communicated through the App or by email where reasonable. Continued use of the App after a change constitutes acceptance of the updated policy.</p>
+
+<h2>Contact</h2>
+
+<p>Questions about this Privacy Policy, or want to exercise your data rights?</p>
+<p>Email: <a href="mailto:hello@transformdigital.co.nz">hello@transformdigital.co.nz</a></p>
+<p>Operator: Michael Cao, trading as Transform Digital, New Zealand</p>
+
+</body>
+</html>
